@@ -18,7 +18,6 @@ Q5.
 
 Find employees working in departments where salary is more than 30000.
 
-🟡 Medium Level Questions
 Q6.
 
 Find employees whose salary is less than average salary of IT department.
@@ -36,5 +35,6 @@ Q9.
 Find second highest salary using subquery.
 
 Q10.
+
 
 Find employees whose salary is greater than salary of employee 'Arun'.
