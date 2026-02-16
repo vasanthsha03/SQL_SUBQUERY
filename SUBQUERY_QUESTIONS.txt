@@ -1,0 +1,40 @@
+Q1.
+
+Find employees who earn more than the minimum salary.
+
+Q2.
+
+Find employees who work in the same department as Bala.
+
+Q3.
+
+Find employees whose salary is greater than average salary.
+
+Q4.
+
+Find employees who earn the highest salary in the company.
+
+Q5.
+
+Find employees working in departments where salary is more than 30000.
+
+🟡 Medium Level Questions
+Q6.
+
+Find employees whose salary is less than average salary of IT department.
+
+Q7.
+
+Find departments where average salary is greater than overall average salary.
+
+Q8.
+
+Find employees who are not working in HR department (Use Subquery).
+
+Q9.
+
+Find second highest salary using subquery.
+
+Q10.
+
+Find employees whose salary is greater than salary of employee 'Arun'.
